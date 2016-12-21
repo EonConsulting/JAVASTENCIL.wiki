@@ -1,4 +1,4 @@
-# The Observer Pattern
+#2. The Observer Pattern
 
 ## Introduction
 
