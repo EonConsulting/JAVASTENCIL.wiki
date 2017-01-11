@@ -4,11 +4,11 @@
 
 [3. Output] (https://github.com/EonConsulting/JAVASTENCIL/wiki/3.-Output)
 
-1. Output Text
+[a. Output Text](https://github.com/EonConsulting/JAVASTENCIL/wiki/4.-Output-Text)
 
-1. Output The GUI
+[b. Output The GUI](https://github.com/EonConsulting/JAVASTENCIL/wiki/5.-Output-Gui)
 
-[4. The Observer Pattern] (https://github.com/EonConsulting/JAVASTENCIL/wiki/2.-Output)
+[4. The Observer Pattern] (https://github.com/EonConsulting/JAVASTENCIL/wiki/2.-The-Observer-Pattern)
 
 
 
